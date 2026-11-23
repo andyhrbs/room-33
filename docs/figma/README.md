@@ -2,7 +2,7 @@
 
 Quand Andyh dit **« maj figma »**, on ne se fie pas à ce qu'il décrit ni à un coup d'œil : on passe **tout le fichier Figma** au crible pour retrouver chaque changement, au détail près, puis on l'applique sur le site (branche `dev`).
 
-Fichier : `rug9BnVFR2UBMfGUQH8kug` — pages suivies : « 🖥 UI — Écrans » (`1:4`), « 🧩 Kit UI » (`1:3`), variables et styles de texte.
+Fichier : `tgRmNVNACEl6yaSz3SGq3K` — pages suivies : « 🖥 UI — Écrans » (`1:4`), « 🧩 Kit UI » (`1:3`), variables et styles de texte.
 
 ## Étapes
 

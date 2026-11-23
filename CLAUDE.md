@@ -42,7 +42,7 @@ Claude = mentor + développeur. Lire ce fichier en entier avant d'agir.
 - Statut sous « Écouter un extrait » : « 30 s » (plus de « aperçu Deezer »).
 
 ## Figma
-- Fichier `rug9BnVFR2UBMfGUQH8kug` ; pages « 🖥 UI — Écrans » `1:4`, « 🧩 Kit UI » `1:3`.
+- Fichier `tgRmNVNACEl6yaSz3SGq3K` (« Room 33 — Wireframes », compte Figma Sup de Pub andyh.robinson@supdepub.com, offre Étudiant ; l'ancien fichier `rug9BnVFR2UBMfGUQH8kug` de l'équipe de Julien est verrouillé, ne plus l'utiliser) ; pages « 🖥 UI — Écrans » `1:4`, « 🧩 Kit UI » `1:3`.
 - **« maj figma »** : procédure dans `docs/figma/README.md` (scan → diff avec `docs/figma/empreintes.txt` → détail → appliquer ordi + mobile → tester → push dev → mettre à jour les empreintes → lister chaque changement). Si Andyh précise les écrans touchés, ne scanner que ceux-là.
 - Limite connue : le scan ne voit pas les retouches faites à l'intérieur d'une instance (calque masqué, texte modifié directement).
 

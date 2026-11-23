@@ -1,4 +1,4 @@
-# Empreintes Figma de référence — 20 nov. 2026 : « Tout le bac » sans hero, pochettes en grille (ordi + mobile)
+# Empreintes Figma de référence — 23 nov. 2026 : nouveau fichier (compte Sup de Pub) ; fiche disque : « Crédits » repliés (ordi + mobile)
 14:6:cadre 5elfv1
 23:674 1ogdrx3
 14:7 12jaay8
@@ -57,21 +57,21 @@
 17:353 121ephq
 17:382 12pi92j
 182:2248 tu08b2
-18:574:cadre 6xauqi
-23:863 1ktxkqa
+18:574:cadre a782x7
+23:863 1etg1nt
 18:575 16rrakx
-18:577 1hxljzk
-372:3187 iki6hz
-18:601 19majb5
-18:621 17vmfn0
-18:629 1l2jo96
-18:654 bo28n8
+18:577 1ssf4zf
+372:3187 ylrq69
+18:601 1qmm889
+18:621 8b9tev
+18:629 ewkfjv
+18:654 1eiqp1h
 18:677 1fgcwlb
 18:670 p4phlg
 18:435:cadre 1pt8vei
 23:847 1bf1di4
 18:436 1bb7i3g
-18:438 cj30em
+18:438 e37rer
 372:3115 1x9panp
 18:474 fkp34
 18:488 1rkuw7y

@@ -1,4 +1,4 @@
-// Room 33 — « maj figma » : empreintes du fichier Figma (rug9BnVFR2UBMfGUQH8kug), à coller tel quel dans use_figma.
+// Room 33 — « maj figma » : empreintes du fichier Figma (tgRmNVNACEl6yaSz3SGq3K), à coller tel quel dans use_figma.
 // Lecture seule. Renvoie une ligne « id empreinte » par élément suivi :
 //   - chaque bloc de 1er niveau de chaque écran (page « 🖥 UI — Écrans ») + le cadre de l'écran lui-même (suffixe :cadre)
 //   - chaque composant / groupe de 2e niveau du « 🧩 Kit UI » (boutons, cartes, nav…)
