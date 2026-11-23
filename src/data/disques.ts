@@ -8,6 +8,7 @@
 // ==========================================================================
 import type { Motif } from '../components/types';
 import { infosAlbums, infosTitres, type Piste } from '../lib/catalogue';
+import { creditsAlbums, type Credits } from '../lib/credits';
 import { ecoutesDuMois } from '../lib/ecoutes';
 import donneesBacs from './cms/bacs.json';
 import donneesTop from './cms/top.json';
@@ -34,6 +35,7 @@ export interface Disque {
   coupDeCoeur?: string;  // titre du morceau préféré d'Andyh sur l'album (admin), signalé dans la tracklist de la fiche
   ajoute: string;      // date d'ajout (ordre des disques, « mis à jour le » des bacs)
   textes: TextesDisque; // ce qu'Andyh écrit dans l'admin (peut être vide)
+  creditsAuto?: Credits; // crédits trouvés au build (MusicBrainz) + ligne ℗ (Spotify)
 }
 export interface TextesDisque {
   avis?: string; avisCourt?: string;
@@ -68,6 +70,10 @@ for (const d of disques) {
   Object.assign(d, { spotifyId: i.spotifyId, pistes: i.pistes, extraitAlbum: i.extraitAlbum }, i.pochette && { pochette: i.pochette }, i.annee && { annee: i.annee }, i.label && { label: i.label }, i.lienSpotify && { lienSpotify: i.lienSpotify }, i.lienArtiste && { lienArtiste: i.lienArtiste }, i.photoArtiste && { photoArtiste: i.photoArtiste }, i.upc && { upc: i.upc }, Object.keys(i.liens).length && { liens: i.liens });
 }
 
+// Crédits : MusicBrainz (par code-barres) + ligne ℗ Spotify
+const credits = await creditsAlbums(disques.map((d) => ({ cle: d.slug, upc: d.upc, spotifyId: d.spotifyId })));
+for (const d of disques) d.creditsAuto = credits.get(d.slug);
+
 export const parSlug = (slug: string) => disques.find((d) => d.slug === slug)!;
 
 // Bacs : un bac par genre, rempli automatiquement avec les disques de ce genre
@@ -98,7 +104,8 @@ export const fiche = (d: Disque) => {
   const i = disques.indexOf(d);
   const memeVeine = [...disques.filter((x) => x !== d && x.genre === d.genre), ...disques.filter((x) => x !== d && x.genre !== d.genre)].slice(0, 4);
   const t = d.textes;
-  const credits = t.credits?.filter((c) => c.role && c.nom).map((c) => [c.role, c.nom] as [string, string]);
+  // crédits saisis dans l'admin, sinon ceux trouvés au build ; aucun = pas de bloc « Crédits »
+  const saisis = t.credits?.filter((c) => c.role && c.nom).map((c) => [c.role, c.nom] as [string, string]);
   return {
     reference: `DSQ-${String(i + 1).padStart(3, '0')}`,
     avis: t.avis || '« Ici, ton avis en 3 à 5 phrases, comme une note de pochette. Ce que ce disque te fait, quand tu l’écoutes, le morceau à écouter en premier si on ne connaît pas. »',
@@ -108,7 +115,8 @@ export const fiche = (d: Disque) => {
       texte: t.moment?.texte || 'À 1:24, la voix décroche et tout le morceau s’envole. Le passage qui m’accroche, en deux ou trois phrases.',
       texteCourt: t.moment?.texteCourt || t.moment?.texte || 'À 1:24, la voix décroche et tout le morceau s’envole.',
     },
-    credits: credits?.length ? credits : [['Claviers', 'Nom du pianiste'], ['Basse', 'Nom du bassiste'], ['Batterie', 'Nom du batteur'], ['Production', 'Nom du producteur']],
+    credits: saisis?.length ? saisis : d.creditsAuto?.roles ?? [],
+    phono: d.creditsAuto?.phono,
     artiste: { bio: t.bio || 'Deux lignes pour situer l’artiste : d’où il vient, ce qu’il a changé, par quel disque commencer.', bioCourte: t.bioCourte || t.bio || 'Deux lignes pour situer l’artiste.' },
     memeVeine,
     precedent: disques[(i - 1 + disques.length) % disques.length],

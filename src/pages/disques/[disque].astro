@@ -49,11 +49,22 @@ const dureeTotale = secondes >= 3600 ? `${Math.floor(secondes / 3600)} h ${Math.
         <p class="texte-petit texte-secondaire seulement-ordi">{[d.annee, d.genre, d.label].filter(Boolean).join(" · ")}</p>
         <p class="texte-corps seulement-mobile">{d.artiste} · {d.annee} · {d.genre}</p>
         <Ecoute titre={d.titre} artiste={d.artiste} type="album" liens={d.liens} upc={d.upc} deezer={d.extraitAlbum} liste={pistes.length > 0 ? '.pistes' : undefined} />
-        <dl class="credits seulement-ordi">
-          {f.credits.slice(1).map(([role, nom]) => (
-            <div><dt class="texte-avis">{role}</dt><dd class="texte-petit texte-secondaire">— {nom}</dd></div>
-          ))}
-        </dl>
+        {(f.credits.length > 0 || f.phono) && (
+          <!-- Crédits repliés : un petit lien qui déplie la liste sur place (prend peu de place) -->
+          <details class="credits">
+            <summary class="texte-petit"><span>Crédits</span><Icone nom="chevron-bas" taille={16} class="chevron" /></summary>
+            <div class="credits-contenu">
+              {f.credits.length > 0 && (
+                <dl>
+                  {f.credits.map(([role, nom]) => (
+                    <div><dt class="texte-petit">{role}</dt><dd class="texte-petit texte-secondaire">{nom}</dd></div>
+                  ))}
+                </dl>
+              )}
+              {f.phono && <p class="texte-legende texte-secondaire">{f.phono}</p>}
+            </div>
+          </details>
+        )}
       </div>
     </section>
 
@@ -148,9 +159,17 @@ const dureeTotale = secondes >= 3600 ? `${Math.floor(secondes / 3600)} h ${Math.
   }
   .macaron { width: 30%; aspect-ratio: 1; border-radius: 50%; background: var(--couleur-accent-defaut); }
   .infos { display: grid; gap: var(--espace-md); justify-items: start; }
-  .credits { display: grid; gap: var(--espace-2xs); margin: 0; }
-  .credits div { display: flex; align-items: baseline; gap: var(--espace-xs); }
+  .credits summary { display: inline-flex; align-items: center; gap: var(--espace-2xs); min-height: 44px; list-style: none; cursor: pointer; color: var(--couleur-texte-secondaire); }
+  .credits summary::-webkit-details-marker { display: none; }
+  .credits summary:hover { color: var(--couleur-texte-principal); }
+  .credits summary span { text-decoration: underline; text-underline-offset: 0.3em; text-decoration-thickness: var(--trait-filet); }
+  .credits :global(.chevron) { transition: transform var(--duree-normal) var(--courbe-sortie); }
+  .credits[open] :global(.chevron) { transform: rotate(180deg); }
+  .credits-contenu { display: grid; gap: var(--espace-xs); padding-bottom: var(--espace-xs); }
+  .credits dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--espace-2xs) var(--espace-sm); margin: 0; }
+  .credits dl div { display: contents; }
   .credits dd { margin: 0; }
+  .credits-contenu p { margin: 0; }
 
   /* Bandes éditoriales : titre à gauche, texte à droite */
   .bande { padding-block: clamp(4rem, 2.59rem + 6.01vw, 7.5rem); }
