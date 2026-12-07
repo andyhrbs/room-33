@@ -1,4 +1,4 @@
-# Empreintes Figma de référence — 7 déc. 2026 : fiche disque ordi, « Mon avis » en deux colonnes comme le site ; « Qui je suis » réaligné après import
+# Empreintes Figma de référence — 7 déc. 2026 : « Mes écoutes » sans Spotify (platine à l'arrêt + message) ; fiche disque « Mon avis » ; « Qui je suis » réaligné
 14:6:cadre 5elfv1
 23:674 1ogdrx3
 14:7 12jaay8
@@ -102,8 +102,8 @@
 287:2791 103hzr2
 287:2867 11cunfn
 287:2868 1ldp7ap
-192:2230:cadre 11ctgto
-192:2231 1btam9p
+192:2230:cadre 1fklc8t
+620:4035 wwdpjk
 192:2158:cadre oh6y9v
 192:2159 43ufou
 25:980:cadre jnh3w5
@@ -114,8 +114,8 @@
 25:1113 1b9dkri
 25:1136 1afyz7
 25:1129 p4phlg
-192:2175:cadre o5303f
-192:2176 fadgp6
+192:2175:cadre ml1pxo
+620:3908 1er71ht
 192:2145:cadre 1mmrqlg
 192:2146 1pgn6wd
 25:774:cadre zqobt6
