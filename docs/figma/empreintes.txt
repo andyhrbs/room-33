@@ -1,4 +1,4 @@
-# Empreintes Figma de référence — 23 nov. 2026 : nouveau fichier (compte Sup de Pub) ; fiche disque : « Crédits » repliés (ordi + mobile)
+# Empreintes Figma de référence — 7 déc. 2026 : fiche disque ordi, « Mon avis » en deux colonnes comme le site ; « Qui je suis » réaligné après import
 14:6:cadre 5elfv1
 23:674 1ogdrx3
 14:7 12jaay8
@@ -70,10 +70,10 @@
 18:670 p4phlg
 18:435:cadre 1pt8vei
 23:847 1bf1di4
-18:436 1bb7i3g
+18:436 17pa8oc
 18:438 e37rer
 372:3115 1x9panp
-18:474 fkp34
+18:474 e6771i
 18:488 1rkuw7y
 18:502 msxf7
 18:532 1o91b8d
