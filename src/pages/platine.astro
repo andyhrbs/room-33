@@ -38,6 +38,12 @@ const rang = (i: number) => String(i + 1).padStart(2, '0');
         <span class="marche"></span>
         <span class="vitesses"><span></span><span></span></span>
       </div>
+      <!-- Dernier recours (aucune écoute Spotify, ni en direct ni au build) : un message à la place des valeurs de démo -->
+      <div class="vide" data-vide hidden>
+        <p class="titre-h2">La platine fait une pause&nbsp;: mes écoutes reviennent dans un instant.</p>
+        <p class="texte-corps-l texte-secondaire">En attendant, servez-vous dans les bacs.</p>
+        <Bouton style="secondaire" href="/bacs" iconeDroite="fleche-droite">Voir mes disques</Bouton>
+      </div>
       <div class="morceau" data-zone aria-busy="true">
         <p class="texte-label direct" data-etat><span class="point"></span><span class="seulement-ordi">En ce moment sur la platine</span><span class="seulement-mobile">En ce moment</span></p>
         <h2 id="titre-en-cours" class="titre-display" data-titre>{enCours.titre}</h2>
@@ -222,6 +228,8 @@ const rang = (i: number) => String(i + 1).padStart(2, '0');
       if (premiere) { afficherEnCours(d); memoriser(d); }
       afficherClassements(d);
       $('[data-indispo]').hidden = true;
+      $('[data-vide]').hidden = true;
+      document.querySelector('.rideau')?.classList.remove('sans-ecoutes');
       zones.forEach((z) => z.classList.remove('demo'));
     } catch {
       if (n !== demande) return;
@@ -233,8 +241,9 @@ const rang = (i: number) => String(i + 1).padStart(2, '0');
         zones.forEach((z) => z.classList.remove('demo'));
         const msg = $('[data-indispo]'); msg.textContent = `Mes écoutes en direct ne répondent pas : voici celles du ${dateCopie()}.`; msg.hidden = false;
       } else {
-        $('[data-indispo]').hidden = false;
-        zones.forEach((z) => z.classList.add('demo'));
+        // aucune vraie écoute disponible : jamais de valeurs de démo, un message et un chemin vers les bacs
+        document.querySelector('.rideau')?.classList.add('sans-ecoutes');
+        $('[data-vide]').hidden = false;
         if (premiere) poserBras(false);
       }
     } finally {
@@ -404,6 +413,11 @@ const rang = (i: number) => String(i + 1).padStart(2, '0');
   /* Chargement : valeurs de démo atténuées jusqu'à l'arrivée des vraies données */
   [data-zone] { transition: opacity var(--duree-normal) var(--courbe-standard); }
   [data-zone][aria-busy='true'], [data-zone].demo { opacity: 0.45; }
+  /* Sans aucune écoute : on retire les blocs de démo, la platine reste (à l'arrêt) avec le message */
+  .sans-ecoutes .morceau, .sans-ecoutes .ecoutes { display: none; }
+  .vide { display: grid; gap: var(--espace-md); justify-items: start; align-content: center; max-width: 34rem; }
+  .vide[hidden] { display: none; }
+  .vide p { margin: 0; }
   .indispo { margin: 0; }
   /* Rien ne joue : le vinyle s'arrête, le point ne clignote plus */
   .vinyle.a-larret { animation-play-state: paused; }
