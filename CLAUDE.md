@@ -49,7 +49,9 @@ Claude = mentor + développeur. Lire ce fichier en entier avant d'agir.
 ## Outils et liens
 - Claude Design : « Room 33 — Objectifs des pages » `J4HSWbuuiLy4qJrs7UwLdM` ; « Charte du mouvement » `FrZxnXQfWE6pGc6L8c3Wk5` ; « Récap technique » `1XkRkhm13uoAwxrTqVN6C6`.
 
-## État (12 nov. 2026)
-- Fait récemment : « Les titres » + coup de cœur sur la fiche ; Top sans ▶ + « Voir le disque » (page Top et accueil) ; aperçu platine de l'accueil branché sur les vraies écoutes ; catalogue Deezer (109/109 titres avec extrait) ; entrée (lampe) plus rapide ; mini-platine ordi 84 px.
-- Frictions ouvertes : « Entrer dans les bacs » trop discret + accueil sans parcours principal ; « Sortir ce disque » en primaire ; « Mon avis » / bio provisoires ; valeurs de démo sur la page Platine si Spotify ne répond pas ; « Voir sur YouTube » trop visible (lives) ; CTA du comptoir trop bas ; aucun retour après une reco (visiteurs).
-- Plus tard : passe qualité (Lighthouse, accessibilité, SEO), contenus réels, mise en production sur `main`.
+## État (7 déc. 2026)
+- Fait depuis le 12 nov. : Top titres et Top albums réels (10 + 10, textes provisoires) ; admin « Mes disques » groupé par bac ; retour hiérarchique (pages du menu → « Retour dans la pièce », fiche → page mère, « Tout le bac » → son bac) ; page « Tout le bac » (`/bacs/[bac]/disques`, pochettes en grand, 10 par 10) ; crédits automatiques repliés sur la fiche (MusicBrainz + ligne ℗ Spotify, `src/lib/credits.ts`) ; « Qui je suis » réécrit avec photo ; 41 vidéos ; panneau vidéo (animations, raccourcis YouTube) ; extraits tronqués → secours Deezer/Apple ; Figma migré sur le compte Sup de Pub.
+- Écart Figma connu : fiche disque ordi, bloc « Mon avis » — sur le site, titre « Mon avis » à gauche + citation à droite ; dans Figma, une seule colonne sans titre. À aligner (accord d'Andyh avant de toucher Figma). Empreintes de la fiche ordi laissées en retard d'ici là.
+- Contenus à fournir par Andyh : vrais avis/bios des 14 disques ajoutés le 19 nov., « pourquoi » des n° 1 du Top, liens Spotify de Saison 00, Karma et BACKWARD (crédits), validation des bacs, ordre des vidéos.
+- Frictions ouvertes : « Voir mes disques » trop discret + accueil sans parcours principal ; « Sortir ce disque » en primaire ; « Mon avis » / bio provisoires ; valeurs de démo sur la page Platine si Spotify ne répond pas ; « Voir sur YouTube » trop visible (vidéos) ; CTA du comptoir trop bas ; aucun retour après une reco (Vos sons).
+- Plus tard : passe qualité (Lighthouse, accessibilité, SEO), mise en production sur `main` (dernière mise en prod : 9 nov.).
