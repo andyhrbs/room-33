@@ -49,7 +49,7 @@ const donnees = await Promise.all(lives.map(async (l) => {
         <span class="pv-qui"><span class="texte-label" data-pv-nom-chaine></span><span class="texte-legende texte-secondaire" data-pv-date></span></span>
       </div>
       <p class="texte-avis pv-mot" data-pv-mot></p>
-      <a class="texte-petit pv-youtube" data-pv-youtube target="_blank" rel="noopener">Voir sur YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      <a class="lien-youtube pv-youtube" data-pv-youtube target="_blank" rel="noopener">Voir sur YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a>
     </div>
     <!-- barre réduite (mobile) : lecture / pause -->
     <button type="button" class="pv-lecture seulement-mobile" data-pv-lecture aria-label="Mettre en pause"><Icone nom="pause" taille={22} class="i-pause" /><Icone nom="lecture" taille={22} class="i-lecture" /></button>
@@ -503,8 +503,6 @@ const donnees = await Promise.all(lives.map(async (l) => {
   .pv-avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .pv-qui { display: grid; }
   .pv-mot { margin: 0; }
-  .pv-youtube { justify-self: start; color: var(--couleur-texte-secondaire); text-underline-offset: 4px; }
-  .pv-youtube:hover { color: var(--couleur-texte-principal); }
   .pv-suite { display: grid; gap: var(--espace-sm); }
   .pv-suite-titre { margin: 0; }
   .pv-liste { display: grid; gap: var(--espace-sm); margin: 0; padding: 0; list-style: none; }

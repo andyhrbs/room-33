@@ -42,7 +42,7 @@ const nom = (l: typeof une) => `${l.artiste} — ${l.titre}`;
             <span class="qui"><span class="texte-label">{chaine(une).nom}</span><span class="texte-legende texte-secondaire">{chaine(une).sous}</span></span>
           </div>
           <p class="texte-avis">{une.mot}</p>
-          <Bouton style="lien" href={surYoutube(une)} target="_blank" rel="noopener">{t.voirYoutube}<span class="visuellement-cache"> : {nom(une)} (nouvel onglet)</span></Bouton>
+          <a class="lien-youtube" href={surYoutube(une)} target="_blank" rel="noopener">{t.voirYoutube}<span class="visuellement-cache"> : {nom(une)} (nouvel onglet)</span></a>
         </div>
       </article>
 
@@ -62,7 +62,7 @@ const nom = (l: typeof une) => `${l.artiste} — ${l.titre}`;
                   <span class="texte-petit texte-secondaire">{[chaine(l).nom, chaine(l).sous].filter(Boolean).join(' · ')}</span>
                 </div>
                 <p class="texte-petit">{l.mot}</p>
-                <a class="texte-petit lien-youtube" href={surYoutube(l)} target="_blank" rel="noopener">{t.voirYoutube}<span class="visuellement-cache"> : {nom(l)} (nouvel onglet)</span></a>
+                <a class="lien-youtube" href={surYoutube(l)} target="_blank" rel="noopener">{t.voirYoutube}<span class="visuellement-cache"> : {nom(l)} (nouvel onglet)</span></a>
               </div>
             </li>
           ))}
@@ -142,7 +142,6 @@ const nom = (l: typeof une) => `${l.artiste} — ${l.titre}`;
   .qui { min-width: 0; display: grid; gap: 2px; }
   .chaine.petite { gap: var(--espace-xs); padding-block: 0; }
   .chaine.petite .avatar { width: 28px; height: 28px; font-size: 1.125rem; padding-top: 2px; }
-  .lien-youtube { justify-self: start; color: var(--couleur-texte-principal); padding-block: var(--espace-xs); }
   @media (max-width: 63.99rem) {
     .lives { gap: var(--espace-2xl); }
     .une { grid-template-columns: 1fr; gap: var(--espace-lg); }

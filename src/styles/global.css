@@ -97,6 +97,16 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: var
 .texte-legende { font-size: var(--taille-legende); line-height: 1.45; }
 .texte-corps-l, .texte-avis, .texte-corps, .texte-petit { text-wrap: pretty; }
 
+/* « Voir sur YouTube » : le même petit lien discret partout (accueil, page vidéos, cartes, panneau) —
+   action secondaire : on regarde d'abord la vidéo sur le site */
+.lien-youtube {
+  justify-self: start; align-self: center; padding-block: var(--espace-xs);
+  font-size: var(--taille-petit); line-height: 1.5;
+  color: var(--couleur-texte-secondaire); text-decoration: underline; text-underline-offset: 4px;
+  transition: color var(--duree-rapide) var(--courbe-standard);
+}
+.lien-youtube:hover { color: var(--couleur-texte-principal); }
+
 .lettrine {
   font-family: var(--police-lettrine);
   font-size: var(--taille-lettrine);

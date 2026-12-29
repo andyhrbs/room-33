@@ -5,7 +5,6 @@
 // Mêmes lives que la page Les lives (gérés dans /admin) : le 1er de la liste est en scène.
 import EnTeteSection from './EnTeteSection.astro';
 import VideoLive from './VideoLive.astro';
-import Bouton from './Bouton.astro';
 import Icone from './Icone.astro';
 import { accueil } from '../data/textes';
 import { lives } from '../data/lives';
@@ -36,7 +35,7 @@ const donnees = (l: Affiche) => JSON.stringify({ youtube: l.youtube, nom: nom(l)
       <div class="chaine">
         <span class="avatar" aria-hidden="true" data-sans-apparition>R<img src={une.photo} alt="" width="44" height="44" data-champ="avatar" /></span>
         <span class="qui"><span class="texte-label" data-champ="chaine">{chaine(une).nom}</span><span class="texte-legende texte-secondaire" data-champ="chaine-sous">{chaine(une).sous}</span></span>
-        <Bouton style="lien" href={yt(une.youtube)} target="_blank" rel="noopener" data-champ="youtube">{t.voirYoutube}<span class="visuellement-cache"> (nouvel onglet)</span></Bouton>
+        <a class="lien-youtube" href={yt(une.youtube)} target="_blank" rel="noopener" data-champ="youtube">{t.voirYoutube}<span class="visuellement-cache"> (nouvel onglet)</span></a>
       </div>
       <p class="texte-avis description" data-champ="mot">{une.mot}</p>
     </div>
