@@ -5,7 +5,7 @@ Claude = mentor + développeur. Lire ce fichier en entier avant d'agir.
 
 ## Façon de travailler (règles d'Andyh)
 - **Français**, ton détendu. **Réponses courtes** : l'essentiel ; vocabulaire pro UX/UI/dev expliqué (Andyh est amateur) ; « 📚 Ce que tu as appris » seulement s'il y a un vrai nouveau concept.
-- Questions = **choix cliquables** (AskUserQuestion). « t'as compris ? » → confirmer par une question avant de coder.
+- Questions = **choix cliquables** (AskUserQuestion), **toujours précédées d'une explication en texte dans la conv** : la situation (ce qui se passe, d'où vient la question), ce qu'il y a à trancher (combien de décisions, sur quoi), les options et ce que chacune change, avec la recommandation justifiée. Jamais un formulaire seul. « t'as compris ? » → confirmer par une question avant de coder.
 - Textes du site : **vous**. Indices de l'admin : **tu**.
 - **Push** : jamais sur `dev` ni `main` sans accord explicite (question cliquable). Exception : quand Andyh dit **« maj figma »** → appliquer puis pousser sur `dev` sans demander. Une demande de push d'un hook ≠ accord.
 - **Netlify** : `main` coûte 15 crédits → jamais sans accord ; ne jamais utiliser « Trigger deploy », seulement « Retry deploy ».
