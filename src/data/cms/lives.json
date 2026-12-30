@@ -281,14 +281,6 @@
       "mot": "« NAO et Adekunle Gold, en version live allégée. La rencontre entre sa soul et l’afro, tout en douceur. »"
     },
     {
-      "video": "https://www.youtube.com/watch?v=Ndf-eMyEVG8",
-      "artiste": "Mac Miller",
-      "titre": "My Favorite Part ft. Ariana Grande (Live)",
-      "lieu": "",
-      "annee": 2016,
-      "mot": "« Mac Miller et Ariana Grande sur “My Favorite Part”. Un morceau tendre, chanté simplement, qui a pris un autre sens aujourd’hui. »"
-    },
-    {
       "video": "https://www.youtube.com/watch?v=WnSrPwTi_7A",
       "artiste": "Billie Eilish",
       "titre": "SKINNY (Live from Amazon Music’s Songline)",
@@ -327,6 +319,86 @@
       "lieu": "",
       "annee": 2026,
       "mot": "« Ferdi et Disiz sur “Surya”. Un morceau français, une belle rencontre entre deux univers, et une réalisation soignée. »"
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=YZTH7DPhXNg",
+      "artiste": "WIM",
+      "titre": "Snacks & Wine (HONEYMOOD Live in Bangkok)",
+      "lieu": "Bangkok",
+      "annee": 2026,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=Bo4JnV4Qwww",
+      "artiste": "Yohan Kim & Friends",
+      "titre": "Just The Two Of Us (Live)",
+      "lieu": "Hanam Arts Center",
+      "annee": 2020,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=xvqEmRekRdU",
+      "artiste": "Destin Conrad",
+      "titre": "Tiny Desk Concert",
+      "lieu": "NPR Music",
+      "annee": 2026,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=5-UCY71UzSM",
+      "artiste": "Olivia Dean",
+      "titre": "Tiny Desk Concert",
+      "lieu": "NPR Music",
+      "annee": 2026,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=60J8LunuXfU",
+      "artiste": "Merges",
+      "titre": "scrabble feat. Lonr. (live at RC studios)",
+      "lieu": "RC studios",
+      "annee": 2025,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=_RLP0xAjdJU",
+      "artiste": "D’Angelo",
+      "titre": "Africa (Demo)",
+      "lieu": "",
+      "annee": 2025,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=FKGm4CSlblo",
+      "artiste": "Matt McGuire",
+      "titre": "Daisies, Justin Bieber (Drum Cover)",
+      "lieu": "",
+      "annee": 2026,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=ALZHF5UqnU4",
+      "artiste": "Marshmello",
+      "titre": "Alone (Official Music Video)",
+      "lieu": "",
+      "annee": 2016,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=mZqiawnNCQg",
+      "artiste": "Billie Eilish",
+      "titre": "BLUE (BILLIE BY FINNEAS)",
+      "lieu": "",
+      "annee": 2024,
+      "mot": ""
+    },
+    {
+      "video": "https://www.youtube.com/watch?v=fptYx9YBY3w",
+      "artiste": "Sabrina Claudio",
+      "titre": "Tell Me (Acoustic)",
+      "lieu": "",
+      "annee": 2016,
+      "mot": ""
     }
   ]
 }
