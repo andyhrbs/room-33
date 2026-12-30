@@ -19,10 +19,16 @@
       "slug": "jazz"
     },
     {
-      "nom": "Rap",
+      "nom": "Rap FR",
       "motif": "lune",
-      "description": "Des textes et des prods qui restent.",
-      "slug": "rap"
+      "description": "Des textes qui se lisent comme des carnets, et des prods qui restent.",
+      "slug": "rap-fr"
+    },
+    {
+      "nom": "Rap US & UK",
+      "motif": "arc",
+      "description": "Les grands albums d’outre-Atlantique et d’outre-Manche, ceux qu’on repasse en entier.",
+      "slug": "rap-us-uk"
     },
     {
       "nom": "Indie",
