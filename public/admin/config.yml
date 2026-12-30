@@ -96,7 +96,7 @@ collections:
             widget: list
             summary: '{{fields.nom}}'
             fields:
-              - { name: nom, label: Nom du bac (le genre), widget: string, hint: "Ex. Soul & R&B. Renommer un bac ne déplace pas ses disques : change aussi leur « Bac (genre) »." }
+              - { name: nom, label: Nom du bac (le genre), widget: string, hint: "Ex. Soul. Renommer un bac ne déplace pas ses disques : change aussi leur « Bac (genre) »." }
               - { name: description, label: Description, widget: text, hint: Une phrase sous le titre du bac. }
               - name: motif
                 label: Motif de la pochette du bac

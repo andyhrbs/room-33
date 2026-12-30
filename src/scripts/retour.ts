@@ -1,6 +1,6 @@
 // ==========================================================================
 // Room 33 — Boutons « ← Retour » : ils ramènent d'où l'on vient (comme le retour du navigateur, au même
-// endroit de la page) et disent où ils mènent : « Retour à mon Top », « Retour au bac Soul & R&B »…
+// endroit de la page) et disent où ils mènent : « Retour à mon Top », « Retour au bac Soul »…
 // - Une petite pile garde les pages traversées dans le site (sessionStorage, pour l'onglet).
 // - Arrivée de l'extérieur (Google, un lien) : pile vide → le retour par défaut de la page
 //   (« Retour dans la pièce » vers l'accueil, ou le bac du disque sur une fiche).

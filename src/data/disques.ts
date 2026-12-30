@@ -215,4 +215,4 @@ export const morceauDuJour = {
 // lus au build sur Spotify ; la page les remet à jour en direct (/api/spotify/ecoute). null = pas de clés au build.
 export const ecoutesMois = await ecoutesDuMois();
 
-export const genres = ['Soul & R&B', 'Jazz', 'Rap', 'Indie', 'Afro', 'Classique'];
+export const genres = ['Soul', 'R&B', 'Jazz', 'Rap', 'Indie', 'Afro', 'Classique'];

@@ -1,10 +1,16 @@
 {
   "bacs": [
     {
-      "nom": "Soul & R&B",
+      "nom": "Soul",
       "motif": "bandes",
-      "description": "Des voix, du groove, et de la chaleur.",
-      "slug": "soul-rnb"
+      "description": "Des voix qui viennent du ventre, des cuivres, et du vécu.",
+      "slug": "soul"
+    },
+    {
+      "nom": "R&B",
+      "motif": "cercles",
+      "description": "Des voix douces, du groove, et la nuit qui tombe.",
+      "slug": "rnb"
     },
     {
       "nom": "Jazz",
