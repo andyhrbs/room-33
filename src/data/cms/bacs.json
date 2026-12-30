@@ -35,12 +35,6 @@
       "motif": "points",
       "description": "Afrobeat, highlife, et tout ce qui fait bouger.",
       "slug": "afro"
-    },
-    {
-      "nom": "Classique",
-      "motif": "cercles",
-      "description": "Le piano d’abord, et le reste.",
-      "slug": "classique"
     }
   ]
 }

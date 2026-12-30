@@ -108,9 +108,9 @@ export const fiche = (d: Disque) => {
   const saisis = t.credits?.filter((c) => c.role && c.nom).map((c) => [c.role, c.nom] as [string, string]);
   return {
     reference: `DSQ-${String(i + 1).padStart(3, '0')}`,
-    // avis et bio vides = blocs masqués sur la fiche (rien de provisoire en ligne)
-    avis: t.avis || '',
-    avisCourt: t.avisCourt || t.avis || '',
+    // avis et bio pas encore écrits : un mot d'attente honnête pour le visiteur (aucun avis inventé)
+    avis: t.avis || '« Je réécoute encore ce disque avant de vous en parler. Repassez bientôt : mon avis sera là, avec le morceau à sortir en premier. »',
+    avisCourt: t.avisCourt || t.avis || '« Mon avis arrive bientôt : je le réécoute encore. »',
     moment: {
       temps: t.moment?.temps || '1:24',
       texte: t.moment?.texte || 'À 1:24, la voix décroche et tout le morceau s’envole. Le passage qui m’accroche, en deux ou trois phrases.',
@@ -118,7 +118,7 @@ export const fiche = (d: Disque) => {
     },
     credits: saisis?.length ? saisis : d.creditsAuto?.roles ?? [],
     phono: d.creditsAuto?.phono,
-    artiste: { bio: t.bio || '', bioCourte: t.bioCourte || t.bio || '' },
+    artiste: { bio: t.bio || 'Je vous présente l’artiste très bientôt. En attendant, sa discographie est juste là.', bioCourte: t.bioCourte || t.bio || 'Je vous présente l’artiste très bientôt.' },
     memeVeine,
     precedent: disques[(i - 1 + disques.length) % disques.length],
     suivant: disques[(i + 1) % disques.length],
@@ -215,4 +215,4 @@ export const morceauDuJour = {
 // lus au build sur Spotify ; la page les remet à jour en direct (/api/spotify/ecoute). null = pas de clés au build.
 export const ecoutesMois = await ecoutesDuMois();
 
-export const genres = ['Soul', 'R&B', 'Jazz', 'Rap', 'Indie', 'Afro', 'Classique'];
+export const genres = ['Soul', 'R&B', 'Jazz', 'Rap', 'Indie', 'Afro'];
