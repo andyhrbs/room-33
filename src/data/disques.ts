@@ -108,8 +108,9 @@ export const fiche = (d: Disque) => {
   const saisis = t.credits?.filter((c) => c.role && c.nom).map((c) => [c.role, c.nom] as [string, string]);
   return {
     reference: `DSQ-${String(i + 1).padStart(3, '0')}`,
-    avis: t.avis || '« Ici, ton avis en 3 à 5 phrases, comme une note de pochette. Ce que ce disque te fait, quand tu l’écoutes, le morceau à écouter en premier si on ne connaît pas. »',
-    avisCourt: t.avisCourt || t.avis || '« Ton avis en 3 à 5 phrases, comme une note de pochette. »',
+    // avis et bio vides = blocs masqués sur la fiche (rien de provisoire en ligne)
+    avis: t.avis || '',
+    avisCourt: t.avisCourt || t.avis || '',
     moment: {
       temps: t.moment?.temps || '1:24',
       texte: t.moment?.texte || 'À 1:24, la voix décroche et tout le morceau s’envole. Le passage qui m’accroche, en deux ou trois phrases.',
@@ -117,7 +118,7 @@ export const fiche = (d: Disque) => {
     },
     credits: saisis?.length ? saisis : d.creditsAuto?.roles ?? [],
     phono: d.creditsAuto?.phono,
-    artiste: { bio: t.bio || 'Deux lignes pour situer l’artiste : d’où il vient, ce qu’il a changé, par quel disque commencer.', bioCourte: t.bioCourte || t.bio || 'Deux lignes pour situer l’artiste.' },
+    artiste: { bio: t.bio || '', bioCourte: t.bioCourte || t.bio || '' },
     memeVeine,
     precedent: disques[(i - 1 + disques.length) % disques.length],
     suivant: disques[(i + 1) % disques.length],
